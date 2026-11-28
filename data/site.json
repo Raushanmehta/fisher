@@ -1,0 +1,794 @@
+{
+  "Fisher": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "navbar": "FisherNavbar1",
+          "footer": "FisherFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "hero",
+                "component": "FisherHero1"
+              },
+              {
+                "key": "about",
+                "component": "FisherAbout1"
+              },
+              {
+                "key": "service",
+                "component": "FisherService1"
+              },
+              {
+                "key": "whyChooseUs",
+                "component": "FisherWhyChooseUs1"
+              },
+              {
+                "key": "testimonial",
+                "component": "FisherTestimonial1"
+              },
+              {
+                "key": "contact",
+                "component": "FisherContact1"
+              },
+              {
+                "key": "cta",
+                "component": "FisherCta1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "navbar": {
+        "variants": {
+          "FisherNavbar1": {
+            "brand": {
+              "name": "FISHER",
+              "subTitle": "TIRE AND AUTO",
+              "established": "SINCE 1953",
+              "homeUrl": "#home"
+            },
+            "navLinks": [
+              {
+                "name": "Home",
+                "href": "#home"
+              },
+              {
+                "name": "About",
+                "href": "#about"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              }
+            ],
+            "ctaButton": {
+              "text": "Contact Us",
+              "mobileText": "Contact",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "footer": {
+        "variants": {
+          "FisherFooter1": {
+            "brand": {
+              "name": "FISHER",
+              "subTitle": "TIRE AND AUTO",
+              "established": "SINCE 1953",
+              "homeUrl": "#home"
+            },
+            "tagline": "OVER 66 YEARS OF EXPERIENCE",
+            "contact": {
+              "phone": "+1 000000000",
+              "email": "info@xyz.com",
+              "address": "3170 Rosewood Lane Unit 200 Beverly Hills, CA 90210",
+              "addressLines": [
+                "3170 Rosewood Lane Unit 200",
+                "Beverly Hills, CA 90210"
+              ]
+            },
+            "menuTitle": "Quick Link",
+            "menuLinks": [
+              {
+                "name": "Home",
+                "href": "#"
+              },
+              {
+                "name": "About",
+                "href": "#"
+              },
+              {
+                "name": "Services",
+                "href": "#"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#"
+              },
+              {
+                "name": "Contact",
+                "href": "#"
+              }
+            ],
+            "infoTitle": "Service",
+            "infoLinks": [
+              {
+                "name": "Wheel Alignment",
+                "href": "#"
+              },
+              {
+                "name": "Brake Services",
+                "href": "#"
+              },
+              {
+                "name": "Tire Rotation",
+                "href": "#"
+              },
+              {
+                "name": "Oil Change",
+                "href": "#"
+              },
+              {
+                "name": "Engine Repair",
+                "href": "#"
+              }
+            ],
+            "socials": [
+              {
+                "platform": "facebook",
+                "url": "https://facebook.com",
+                "label": "Facebook"
+              },
+              {
+                "platform": "linkedin",
+                "url": "https://linkedin.com",
+                "label": "LinkedIn"
+              },
+              {
+                "platform": "instagram",
+                "url": "https://instagram.com",
+                "label": "Instagram"
+              }
+            ],
+            "map": {
+              "query": "3170+Rosewood+Lane+Unit+200,+Beverly+Hills,+CA+90210",
+              "pinLabel": "Fisher Tire and Auto"
+            },
+            "copyright": {
+              "text": "© 2026 Copyright Fisher. All rights reserved. Powered by ",
+              "authorName": "Lestow",
+              "authorUrl": "https://lestow.com"
+            }
+          }
+        }
+      },
+      "hero": {
+        "variants": {
+          "FisherHero1": {
+            "heading": "Where Your Car Gets the Attention It Deserves",
+            "bannerImage": "/hero-banner.avif",
+            "requestButton": {
+              "text": "Request",
+              "href": "#contact"
+            },
+            "secondaryButton": {
+              "text": "Know More",
+              "href": "#about"
+            },
+            "trustBadge": {
+              "title": "65 Years of reliable service",
+              "count": "10k+",
+              "label": "10k+ satisfied client",
+              "avatars": [
+                "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&h=140&q=80",
+                "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=140&h=140&q=80",
+                "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=140&h=140&q=80"
+              ]
+            }
+          }
+        }
+      },
+      "about": {
+        "variants": {
+          "FisherAbout1": {
+            "tag": "About Us",
+            "watermark": "REPAIR",
+            "headline": "Proudly serving Carroll County, MD since 1953. We offer complete Auto and Light Truck Repair, for all Makes and Models.",
+            "mechanicCard": {
+              "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80",
+              "alt": "Experienced mechanic working under the hood giving thumbs up"
+            },
+            "fullServiceCard": {
+              "title": "FULL SERVICE SHOP",
+              "description": "Bumper to bumper, inside and out, we service it all- Car, truck, or SUV.",
+              "visitHeading": "COME AND VISIT US",
+              "visitHours": "Monday, Tuesday, Wednesday, Thursday, Friday 8am-5pm",
+              "closedDay": "Saturday, Closed",
+              "holidays": "Closed New Years Eve and New Years Day"
+            },
+            "callSchedule": {
+              "title": "Call to schedule your next car service now"
+            },
+            "tireServiceCard": {
+              "title": "Tire service & replacement",
+              "description": "From replacement to rotation, alignment to repair, Fisher Tire has you covered.",
+              "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=650&q=80",
+              "requestButton": {
+                "text": "Request",
+                "href": "#contact"
+              }
+            }
+          }
+        }
+      },
+      "service": {
+        "variants": {
+          "FisherService1": {
+            "tag": "OUR EXPERTISE",
+            "headline": "Comprehensive Automotive Services",
+            "description": "Professional maintenance and repair solutions tailored for all vehicle makes and models.",
+            "items": [
+              {
+                "id": 1,
+                "title": "Tire Sales & Precision Balancing",
+                "category": "Tire Care",
+                "description": "New tire fitting, computerized balancing, and seasonal tire rotation for optimal grip and longevity.",
+                "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
+                "iconType": "wheel"
+              },
+              {
+                "id": 2,
+                "title": "Brake Repair & Rotor Replacement",
+                "category": "Safety & Braking",
+                "description": "Comprehensive brake diagnostics, premium ceramic pad installation, and fluid flush services.",
+                "image": "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=800&q=80",
+                "iconType": "brake"
+              },
+              {
+                "id": 3,
+                "title": "Synthetic Oil & Filter Service",
+                "category": "Engine Maintenance",
+                "description": "Premium full-synthetic motor oil changes with multi-point inspection to ensure smooth performance.",
+                "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
+                "iconType": "oil"
+              },
+              {
+                "id": 4,
+                "title": "Battery & Electrical Diagnostics",
+                "category": "Electrical Systems",
+                "description": "Alternator analysis, battery health load testing, and electrical wiring troubleshooting.",
+                "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+                "iconType": "battery"
+              },
+              {
+                "id": 5,
+                "title": "Complete Engine Diagnostics",
+                "category": "Full Service",
+                "description": "Computerized OBD check-engine diagnostics and full bumper-to-bumper mechanical repair.",
+                "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80",
+                "iconType": "wrench"
+              }
+            ]
+          }
+        }
+      },
+      "whyChooseUs": {
+        "variants": {
+          "FisherWhyChooseUs1": {
+            "tag": "Why Choose Us",
+            "headline": "Offering you the best solution for you vehicle.",
+            "paragraphs": [
+              "Fisher Tire and Auto Service is committed to providing efficient, reliable and consistent service and products to our customers by competent professionals.",
+              "We are dedicated to meeting the needs of our long time customers as well as our new customers by maintaining relationships that are based on honesty, communication, trust and mutual satisfaction."
+            ],
+            "button": {
+              "text": "Request",
+              "href": "#contact"
+            },
+            "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=80",
+            "badges": [
+              {
+                "id": 1,
+                "type": "location",
+                "lines": [
+                  "ALWAYS",
+                  "OPEN FOR YOU"
+                ]
+              },
+              {
+                "id": 2,
+                "type": "tag",
+                "lines": [
+                  "UNBEATABLE",
+                  "PRICES"
+                ]
+              },
+              {
+                "id": 3,
+                "type": "award",
+                "lines": [
+                  "PROFESSIONALLY",
+                  "QUALIFIED"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "testimonial": {
+        "variants": {
+          "FisherTestimonial1": {
+            "tag": "Testimonials",
+            "headline": "What our Client say About us",
+            "description": "Explore authentic feedback from clients who trust us with their vehicles every day.",
+            "items": [
+              {
+                "id": 1,
+                "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+                "quote": "Fisher Tire and Auto Service has been servicing my car for many years. Trust and getting the service done in a timely manner are my top priorities. They provide me with quick service and fair pricing. I feel like I have a mechanic in the Family when I go to Fisher's",
+                "author": "Sarah Johnson",
+                "role": "Happy Homeowner"
+              },
+              {
+                "id": 2,
+                "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80",
+                "quote": "The transparency and quality of auto repair here is unmatched in Westminster. They explained every detail of my brake replacement, finished ahead of schedule, and saved me money compared to dealership quotes.",
+                "author": "David Miller",
+                "role": "Verified Customer"
+              },
+              {
+                "id": 3,
+                "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80",
+                "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
+                "author": "Emily Watson",
+                "role": "Local Resident"
+              }
+            ]
+          }
+        }
+      },
+      "contact": {
+        "variants": {
+          "FisherContact1": {
+            "tag": "Contact Us",
+            "headlineMain": "Let's Work Together To ",
+            "headlineHighlight": "Achieve Your Goals",
+            "description": "Have questions about our services or need assistance with your vehicle? We're here to help you get back on the road safely!",
+            "locationTitle": "Our Location",
+            "phoneTitle": "Office Number",
+            "mailTitle": "Our Mail",
+            "form": {
+              "firstNameLabel": "First Name",
+              "firstNamePlaceholder": "First Name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Email",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Phone Number",
+              "serviceLabel": "Service Name",
+              "servicePlaceholder": "Service Type (e.g. Brake repair, Tires)",
+              "messageLabel": "Message",
+              "messagePlaceholder": "Type your message...",
+              "buttonText": "SEND",
+              "successMessage": "Thank you! Your request has been submitted."
+            }
+          }
+        }
+      },
+      "cta": {
+        "variants": {
+          "FisherCta1": {
+            "callTitle": "CALL US",
+            "emailTitle": "EMAIL US",
+            "hoursTitle": "OPENING HOURS"
+          }
+        }
+      }
+    }
+  },
+  "QuickTech": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "navbar": "FisherNavbar1",
+          "footer": "FisherFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "hero",
+                "component": "FisherHero1"
+              },
+              {
+                "key": "about",
+                "component": "FisherAbout1"
+              },
+              {
+                "key": "service",
+                "component": "FisherService1"
+              },
+              {
+                "key": "whyChooseUs",
+                "component": "FisherWhyChooseUs1"
+              },
+              {
+                "key": "testimonial",
+                "component": "FisherTestimonial1"
+              },
+              {
+                "key": "contact",
+                "component": "FisherContact1"
+              },
+              {
+                "key": "cta",
+                "component": "FisherCta1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "navbar": {
+        "variants": {
+          "FisherNavbar1": {
+            "brand": {
+              "name": "FISHER",
+              "subTitle": "TIRE AND AUTO",
+              "established": "SINCE 1953",
+              "homeUrl": "#home"
+            },
+            "navLinks": [
+              {
+                "name": "Home",
+                "href": "#home"
+              },
+              {
+                "name": "About",
+                "href": "#about"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              }
+            ],
+            "ctaButton": {
+              "text": "Contact Us",
+              "mobileText": "Contact",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "footer": {
+        "variants": {
+          "FisherFooter1": {
+            "brand": {
+              "name": "FISHER",
+              "subTitle": "TIRE AND AUTO",
+              "established": "SINCE 1953",
+              "homeUrl": "#home"
+            },
+            "tagline": "OVER 66 YEARS OF EXPERIENCE",
+            "contact": {
+              "phone": "+1 000000000",
+              "email": "info@xyz.com",
+              "address": "3170 Rosewood Lane Unit 200 Beverly Hills, CA 90210",
+              "addressLines": [
+                "3170 Rosewood Lane Unit 200",
+                "Beverly Hills, CA 90210"
+              ]
+            },
+            "menuTitle": "Menus",
+            "menuLinks": [
+              {
+                "name": "Privacy & Cookie Policy",
+                "href": "#"
+              },
+              {
+                "name": "Security Policy",
+                "href": "#"
+              },
+              {
+                "name": "Terms & Conditions",
+                "href": "#"
+              },
+              {
+                "name": "Disclaimer",
+                "href": "#"
+              }
+            ],
+            "infoTitle": "Information",
+            "infoLinks": [
+              {
+                "name": "Terms of Service",
+                "href": "#"
+              },
+              {
+                "name": "Right of withdrawal",
+                "href": "#"
+              },
+              {
+                "name": "privacy",
+                "href": "#"
+              }
+            ],
+            "socials": [
+              {
+                "platform": "facebook",
+                "url": "https://facebook.com",
+                "label": "Facebook"
+              },
+              {
+                "platform": "linkedin",
+                "url": "https://linkedin.com",
+                "label": "LinkedIn"
+              },
+              {
+                "platform": "instagram",
+                "url": "https://instagram.com",
+                "label": "Instagram"
+              }
+            ],
+            "map": {
+              "query": "3170+Rosewood+Lane+Unit+200,+Beverly+Hills,+CA+90210",
+              "pinLabel": "Fisher Tire and Auto"
+            },
+            "copyright": {
+              "text": "© 2026 Copyright Fisher. All rights reserved. Powered by ",
+              "authorName": "Lestow",
+              "authorUrl": "https://lestow.com"
+            }
+          }
+        }
+      },
+      "hero": {
+        "variants": {
+          "FisherHero1": {
+            "heading": "Where Your Car Gets the Attention It Deserves",
+            "bannerImage": "/hero-banner.avif",
+            "requestButton": {
+              "text": "Request",
+              "href": "#contact"
+            },
+            "secondaryButton": {
+              "text": "Know More",
+              "href": "#about"
+            },
+            "trustBadge": {
+              "title": "65 Years of reliable service",
+              "count": "10k+",
+              "label": "10k+ satisfied client",
+              "avatars": [
+                "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&h=140&q=80",
+                "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=140&h=140&q=80",
+                "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=140&h=140&q=80"
+              ]
+            }
+          }
+        }
+      },
+      "about": {
+        "variants": {
+          "FisherAbout1": {
+            "tag": "About Us",
+            "watermark": "REPAIR",
+            "headline": "Proudly serving Carroll County, MD since 1953. We offer complete Auto and Light Truck Repair, for all Makes and Models.",
+            "mechanicCard": {
+              "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80",
+              "alt": "Experienced mechanic working under the hood giving thumbs up"
+            },
+            "fullServiceCard": {
+              "title": "FULL SERVICE SHOP",
+              "description": "Bumper to bumper, inside and out, we service it all- Car, truck, or SUV.",
+              "visitHeading": "COME AND VISIT US",
+              "visitHours": "Monday, Tuesday, Wednesday, Thursday, Friday 8am-5pm",
+              "closedDay": "Saturday, Closed",
+              "holidays": "Closed New Years Eve and New Years Day"
+            },
+            "callSchedule": {
+              "title": "Call to schedule your next car service now"
+            },
+            "tireServiceCard": {
+              "title": "Tire service & replacement",
+              "description": "From replacement to rotation, alignment to repair, Fisher Tire has you covered.",
+              "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=650&q=80",
+              "requestButton": {
+                "text": "Request",
+                "href": "#contact"
+              }
+            }
+          }
+        }
+      },
+      "service": {
+        "variants": {
+          "FisherService1": {
+            "tag": "OUR EXPERTISE",
+            "headline": "Comprehensive Automotive Services",
+            "description": "Professional maintenance and repair solutions tailored for all vehicle makes and models.",
+            "items": [
+              {
+                "id": 1,
+                "title": "Tire Sales & Precision Balancing",
+                "category": "Tire Care",
+                "description": "New tire fitting, computerized balancing, and seasonal tire rotation for optimal grip and longevity.",
+                "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
+                "iconType": "wheel"
+              },
+              {
+                "id": 2,
+                "title": "Brake Repair & Rotor Replacement",
+                "category": "Safety & Braking",
+                "description": "Comprehensive brake diagnostics, premium ceramic pad installation, and fluid flush services.",
+                "image": "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=800&q=80",
+                "iconType": "brake"
+              },
+              {
+                "id": 3,
+                "title": "Synthetic Oil & Filter Service",
+                "category": "Engine Maintenance",
+                "description": "Premium full-synthetic motor oil changes with multi-point inspection to ensure smooth performance.",
+                "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
+                "iconType": "oil"
+              },
+              {
+                "id": 4,
+                "title": "Battery & Electrical Diagnostics",
+                "category": "Electrical Systems",
+                "description": "Alternator analysis, battery health load testing, and electrical wiring troubleshooting.",
+                "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+                "iconType": "battery"
+              },
+              {
+                "id": 5,
+                "title": "Complete Engine Diagnostics",
+                "category": "Full Service",
+                "description": "Computerized OBD check-engine diagnostics and full bumper-to-bumper mechanical repair.",
+                "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80",
+                "iconType": "wrench"
+              }
+            ]
+          }
+        }
+      },
+      "whyChooseUs": {
+        "variants": {
+          "FisherWhyChooseUs1": {
+            "tag": "Why Choose Us",
+            "headline": "Offering you the best solution for you vehicle.",
+            "paragraphs": [
+              "Fisher Tire and Auto Service is committed to providing efficient, reliable and consistent service and products to our customers by competent professionals.",
+              "We are dedicated to meeting the needs of our long time customers as well as our new customers by maintaining relationships that are based on honesty, communication, trust and mutual satisfaction."
+            ],
+            "button": {
+              "text": "Request",
+              "href": "#contact"
+            },
+            "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=80",
+            "badges": [
+              {
+                "id": 1,
+                "type": "location",
+                "lines": [
+                  "ALWAYS",
+                  "OPEN FOR YOU"
+                ]
+              },
+              {
+                "id": 2,
+                "type": "tag",
+                "lines": [
+                  "UNBEATABLE",
+                  "PRICES"
+                ]
+              },
+              {
+                "id": 3,
+                "type": "award",
+                "lines": [
+                  "PROFESSIONALLY",
+                  "QUALIFIED"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "testimonial": {
+        "variants": {
+          "FisherTestimonial1": {
+            "tag": "Testimonials",
+            "headline": "What our Client say About us",
+            "description": "Explore authentic feedback from clients who trust us with their vehicles every day.",
+            "items": [
+              {
+                "id": 1,
+                "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+                "quote": "Fisher Tire and Auto Service has been servicing my car for many years. Trust and getting the service done in a timely manner are my top priorities. They provide me with quick service and fair pricing. I feel like I have a mechanic in the Family when I go to Fisher's",
+                "author": "Sarah Johnson",
+                "role": "Happy Homeowner"
+              },
+              {
+                "id": 2,
+                "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80",
+                "quote": "The transparency and quality of auto repair here is unmatched in Westminster. They explained every detail of my brake replacement, finished ahead of schedule, and saved me money compared to dealership quotes.",
+                "author": "David Miller",
+                "role": "Verified Customer"
+              },
+              {
+                "id": 3,
+                "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80",
+                "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
+                "author": "Emily Watson",
+                "role": "Local Resident"
+              }
+            ]
+          }
+        }
+      },
+      "contact": {
+        "variants": {
+          "FisherContact1": {
+            "tag": "Contact Us",
+            "headlineMain": "Let's Work Together To ",
+            "headlineHighlight": "Achieve Your Goals",
+            "description": "Have questions about our services or need assistance with your vehicle? We're here to help you get back on the road safely!",
+            "locationTitle": "Our Location",
+            "phoneTitle": "Office Number",
+            "mailTitle": "Our Mail",
+            "form": {
+              "firstNameLabel": "First Name",
+              "firstNamePlaceholder": "First Name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Email",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Phone Number",
+              "serviceLabel": "Service Name",
+              "servicePlaceholder": "Service Type (e.g. Brake repair, Tires)",
+              "messageLabel": "Message",
+              "messagePlaceholder": "Type your message...",
+              "buttonText": "SEND",
+              "successMessage": "Thank you! Your request has been submitted."
+            }
+          }
+        }
+      },
+      "cta": {
+        "variants": {
+          "FisherCta1": {
+            "callTitle": "CALL US",
+            "emailTitle": "EMAIL US",
+            "hoursTitle": "OPENING HOURS"
+          }
+        }
+      }
+    }
+  }
+}
