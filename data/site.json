@@ -105,50 +105,50 @@
             "menuLinks": [
               {
                 "name": "Home",
-                "href": "#"
+                "href": "#home"
               },
               {
                 "name": "About",
-                "href": "#"
+                "href": "#about"
               },
               {
                 "name": "Services",
-                "href": "#"
+                "href": "#services"
               },
               {
                 "name": "Why Choose Us",
-                "href": "#"
+                "href": "#why-choose-us"
               },
               {
                 "name": "Testimonials",
-                "href": "#"
+                "href": "#testimonials"
               },
               {
                 "name": "Contact",
-                "href": "#"
+                "href": "#contact"
               }
             ],
             "infoTitle": "Service",
             "infoLinks": [
               {
                 "name": "Wheel Alignment",
-                "href": "#"
+                "href": "#services"
               },
               {
                 "name": "Brake Services",
-                "href": "#"
+                "href": "#services"
               },
               {
                 "name": "Tire Rotation",
-                "href": "#"
+                "href": "#services"
               },
               {
                 "name": "Oil Change",
-                "href": "#"
+                "href": "#services"
               },
               {
                 "name": "Engine Repair",
-                "href": "#"
+                "href": "#services"
               }
             ],
             "socials": [
@@ -184,7 +184,7 @@
         "variants": {
           "FisherHero1": {
             "heading": "Where Your Car Gets the Attention It Deserves",
-            "bannerImage": "/hero-banner.avif",
+            "bannerImage": "/images/hero-banner.jpg",
             "requestButton": {
               "text": "Request",
               "href": "#contact"
@@ -198,9 +198,9 @@
               "count": "10k+",
               "label": "10k+ satisfied client",
               "avatars": [
-                "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&h=140&q=80",
-                "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=140&h=140&q=80",
-                "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=140&h=140&q=80"
+                "/images/avatar-1.jpg",
+                "/images/avatar-2.jpg",
+                "/images/avatar-3.jpg"
               ]
             }
           }
@@ -213,7 +213,7 @@
             "watermark": "REPAIR",
             "headline": "Proudly serving Carroll County, MD since 1953. We offer complete Auto and Light Truck Repair, for all Makes and Models.",
             "mechanicCard": {
-              "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80",
+              "image": "/images/about-mechanic.jpg",
               "alt": "Experienced mechanic working under the hood giving thumbs up"
             },
             "fullServiceCard": {
@@ -230,7 +230,7 @@
             "tireServiceCard": {
               "title": "Tire service & replacement",
               "description": "From replacement to rotation, alignment to repair, Fisher Tire has you covered.",
-              "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=650&q=80",
+              "image": "/images/about-tire-service.jpg",
               "requestButton": {
                 "text": "Request",
                 "href": "#contact"
@@ -251,7 +251,7 @@
                 "title": "Tire Sales & Precision Balancing",
                 "category": "Tire Care",
                 "description": "New tire fitting, computerized balancing, and seasonal tire rotation for optimal grip and longevity.",
-                "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-tires.jpg",
                 "iconType": "wheel"
               },
               {
@@ -259,7 +259,7 @@
                 "title": "Brake Repair & Rotor Replacement",
                 "category": "Safety & Braking",
                 "description": "Comprehensive brake diagnostics, premium ceramic pad installation, and fluid flush services.",
-                "image": "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-brakes.jpg",
                 "iconType": "brake"
               },
               {
@@ -267,7 +267,7 @@
                 "title": "Synthetic Oil & Filter Service",
                 "category": "Engine Maintenance",
                 "description": "Premium full-synthetic motor oil changes with multi-point inspection to ensure smooth performance.",
-                "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-oil.jpg",
                 "iconType": "oil"
               },
               {
@@ -275,7 +275,7 @@
                 "title": "Battery & Electrical Diagnostics",
                 "category": "Electrical Systems",
                 "description": "Alternator analysis, battery health load testing, and electrical wiring troubleshooting.",
-                "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-battery.jpg",
                 "iconType": "battery"
               },
               {
@@ -283,7 +283,7 @@
                 "title": "Complete Engine Diagnostics",
                 "category": "Full Service",
                 "description": "Computerized OBD check-engine diagnostics and full bumper-to-bumper mechanical repair.",
-                "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-engine.jpg",
                 "iconType": "wrench"
               }
             ]
@@ -303,7 +303,7 @@
               "text": "Request",
               "href": "#contact"
             },
-            "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=80",
+            "image": "/images/why-choose-us.jpg",
             "badges": [
               {
                 "id": 1,
@@ -342,21 +342,21 @@
             "items": [
               {
                 "id": 1,
-                "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-1.jpg",
                 "quote": "Fisher Tire and Auto Service has been servicing my car for many years. Trust and getting the service done in a timely manner are my top priorities. They provide me with quick service and fair pricing. I feel like I have a mechanic in the Family when I go to Fisher's",
                 "author": "Sarah Johnson",
                 "role": "Happy Homeowner"
               },
               {
                 "id": 2,
-                "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-2.jpg",
                 "quote": "The transparency and quality of auto repair here is unmatched in Westminster. They explained every detail of my brake replacement, finished ahead of schedule, and saved me money compared to dealership quotes.",
                 "author": "David Miller",
                 "role": "Verified Customer"
               },
               {
                 "id": 3,
-                "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-3.jpg",
                 "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
                 "author": "Emily Watson",
                 "role": "Local Resident"
@@ -505,38 +505,54 @@
                 "Beverly Hills, CA 90210"
               ]
             },
-            "menuTitle": "Menus",
+            "menuTitle": "Quick Link",
             "menuLinks": [
               {
-                "name": "Privacy & Cookie Policy",
-                "href": "#"
+                "name": "Home",
+                "href": "#home"
               },
               {
-                "name": "Security Policy",
-                "href": "#"
+                "name": "About",
+                "href": "#about"
               },
               {
-                "name": "Terms & Conditions",
-                "href": "#"
+                "name": "Services",
+                "href": "#services"
               },
               {
-                "name": "Disclaimer",
-                "href": "#"
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "name": "Contact",
+                "href": "#contact"
               }
             ],
-            "infoTitle": "Information",
+            "infoTitle": "Service",
             "infoLinks": [
               {
-                "name": "Terms of Service",
-                "href": "#"
+                "name": "Wheel Alignment",
+                "href": "#services"
               },
               {
-                "name": "Right of withdrawal",
-                "href": "#"
+                "name": "Brake Services",
+                "href": "#services"
               },
               {
-                "name": "privacy",
-                "href": "#"
+                "name": "Tire Rotation",
+                "href": "#services"
+              },
+              {
+                "name": "Oil Change",
+                "href": "#services"
+              },
+              {
+                "name": "Engine Repair",
+                "href": "#services"
               }
             ],
             "socials": [
@@ -586,9 +602,9 @@
               "count": "10k+",
               "label": "10k+ satisfied client",
               "avatars": [
-                "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&h=140&q=80",
-                "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=140&h=140&q=80",
-                "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=140&h=140&q=80"
+                "/images/avatar-1.jpg",
+                "/images/avatar-2.jpg",
+                "/images/avatar-3.jpg"
               ]
             }
           }
@@ -601,7 +617,7 @@
             "watermark": "REPAIR",
             "headline": "Proudly serving Carroll County, MD since 1953. We offer complete Auto and Light Truck Repair, for all Makes and Models.",
             "mechanicCard": {
-              "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80",
+              "image": "/images/about-mechanic.jpg",
               "alt": "Experienced mechanic working under the hood giving thumbs up"
             },
             "fullServiceCard": {
@@ -618,7 +634,7 @@
             "tireServiceCard": {
               "title": "Tire service & replacement",
               "description": "From replacement to rotation, alignment to repair, Fisher Tire has you covered.",
-              "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=650&q=80",
+              "image": "/images/about-tire-service.jpg",
               "requestButton": {
                 "text": "Request",
                 "href": "#contact"
@@ -639,7 +655,7 @@
                 "title": "Tire Sales & Precision Balancing",
                 "category": "Tire Care",
                 "description": "New tire fitting, computerized balancing, and seasonal tire rotation for optimal grip and longevity.",
-                "image": "https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-tires.jpg",
                 "iconType": "wheel"
               },
               {
@@ -647,7 +663,7 @@
                 "title": "Brake Repair & Rotor Replacement",
                 "category": "Safety & Braking",
                 "description": "Comprehensive brake diagnostics, premium ceramic pad installation, and fluid flush services.",
-                "image": "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-brakes.jpg",
                 "iconType": "brake"
               },
               {
@@ -655,7 +671,7 @@
                 "title": "Synthetic Oil & Filter Service",
                 "category": "Engine Maintenance",
                 "description": "Premium full-synthetic motor oil changes with multi-point inspection to ensure smooth performance.",
-                "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-oil.jpg",
                 "iconType": "oil"
               },
               {
@@ -663,7 +679,7 @@
                 "title": "Battery & Electrical Diagnostics",
                 "category": "Electrical Systems",
                 "description": "Alternator analysis, battery health load testing, and electrical wiring troubleshooting.",
-                "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-battery.jpg",
                 "iconType": "battery"
               },
               {
@@ -671,7 +687,7 @@
                 "title": "Complete Engine Diagnostics",
                 "category": "Full Service",
                 "description": "Computerized OBD check-engine diagnostics and full bumper-to-bumper mechanical repair.",
-                "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80",
+                "image": "/images/service-engine.jpg",
                 "iconType": "wrench"
               }
             ]
@@ -691,7 +707,7 @@
               "text": "Request",
               "href": "#contact"
             },
-            "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=80",
+            "image": "/images/why-choose-us.jpg",
             "badges": [
               {
                 "id": 1,
@@ -730,21 +746,21 @@
             "items": [
               {
                 "id": 1,
-                "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-1.jpg",
                 "quote": "Fisher Tire and Auto Service has been servicing my car for many years. Trust and getting the service done in a timely manner are my top priorities. They provide me with quick service and fair pricing. I feel like I have a mechanic in the Family when I go to Fisher's",
                 "author": "Sarah Johnson",
                 "role": "Happy Homeowner"
               },
               {
                 "id": 2,
-                "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-2.jpg",
                 "quote": "The transparency and quality of auto repair here is unmatched in Westminster. They explained every detail of my brake replacement, finished ahead of schedule, and saved me money compared to dealership quotes.",
                 "author": "David Miller",
                 "role": "Verified Customer"
               },
               {
                 "id": 3,
-                "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80",
+                "image": "/images/testimonial-3.jpg",
                 "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
                 "author": "Emily Watson",
                 "role": "Local Resident"

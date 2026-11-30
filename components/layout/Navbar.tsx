@@ -9,22 +9,54 @@ import { siteMap, QuickTechNavbarData } from "@/data";
 export default function Navbar({ data }: { data?: QuickTechNavbarData }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
+
+  const navData = data || siteMap.navbar;
+  const { brand, navLinks, ctaButton } = navData;
 
   useEffect(() => {
     const handleScroll = () => {
+      // 1. Background blur & shadow on scroll
       if (window.scrollY > 40) {
         setIsScrolled(true);
       } else {
         setIsScrolled(false);
       }
+
+      // 2. Active Section Detection
+      // Include all trackable sections: nav links + contact section
+      const allSections = [
+        ...navLinks.map((item: { href: string }) => item.href.replace("#", "")),
+        "contact",
+      ].filter(Boolean);
+
+      const uniqueSectionIds = [...new Set(allSections)];
+      const viewportTrigger = window.innerHeight * 0.35; // top 35% of viewport
+
+      for (let i = uniqueSectionIds.length - 1; i >= 0; i--) {
+        const id = uniqueSectionIds[i];
+        const element = document.getElementById(id);
+        if (element) {
+          const rect = element.getBoundingClientRect();
+          // Element has reached or passed the trigger line
+          if (rect.top <= viewportTrigger && rect.bottom > 0) {
+            setActiveSection(id);
+            break;
+          }
+        }
+      }
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+    handleScroll(); // run once on mount
 
-  const navData = data || siteMap.navbar;
-  const { brand, navLinks, ctaButton } = navData;
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [navLinks, ctaButton]);
+
+  const isActive = (href: string) => {
+    const sectionId = href.replace("#", "");
+    return activeSection === sectionId;
+  };
 
   return (
     <header
@@ -61,18 +93,25 @@ export default function Navbar({ data }: { data?: QuickTechNavbarData }) {
         </Link>
 
         {/* Center: Desktop Navigation Links Pill */}
-        <nav className="hidden lg:flex items-center bg-[#2d3034]/75 backdrop-blur-md border border-white/15 px-6 py-2.5 rounded-full shadow-lg">
-          <ul className="flex items-center gap-8 text-[14.5px] font-medium text-white/90">
-            {navLinks.map((link: { name: string; href: string }) => (
-              <li key={link.name}>
-                <Link
-                  href={link.href}
-                  className="hover:text-white transition-colors duration-200 cursor-pointer"
-                >
-                  {link.name}
-                </Link>
-              </li>
-            ))}
+        <nav className="hidden lg:flex items-center bg-[#2d3034]/85 backdrop-blur-md border border-white/15 px-3 py-1.5 rounded-full shadow-lg">
+          <ul className="flex items-center gap-1.5 text-[14px] font-medium text-white/90">
+            {navLinks.map((link: { name: string; href: string }) => {
+              const active = isActive(link.href);
+              return (
+                <li key={link.name}>
+                  <Link
+                    href={link.href}
+                    className={`relative px-4 py-1.5 rounded-full transition-all duration-200 cursor-pointer ${
+                      active
+                        ? "bg-[#bd070d] text-white font-semibold shadow-md"
+                        : "text-white/80 hover:text-white hover:bg-white/10"
+                    }`}
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
@@ -110,18 +149,25 @@ export default function Navbar({ data }: { data?: QuickTechNavbarData }) {
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div className="lg:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 transition-all duration-300">
-          <ul className="flex flex-col space-y-4 text-base font-medium text-white/90">
-            {navLinks.map((link: { name: string; href: string }) => (
-              <li key={link.name}>
-                <Link
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block hover:text-[#bd070d] transition-colors py-1"
-                >
-                  {link.name}
-                </Link>
-              </li>
-            ))}
+          <ul className="flex flex-col space-y-2 text-base font-medium text-white/90">
+            {navLinks.map((link: { name: string; href: string }) => {
+              const active = isActive(link.href);
+              return (
+                <li key={link.name}>
+                  <Link
+                    href={link.href}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`block px-3 py-2 rounded-xl transition-colors ${
+                      active
+                        ? "bg-[#bd070d] text-white font-semibold"
+                        : "text-white/80 hover:text-white hover:bg-white/10"
+                    }`}
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </div>
       )}
