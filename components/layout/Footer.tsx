@@ -28,10 +28,10 @@ export default function Footer({ data }: { data?: QuickTechFooterData }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Content Grid (Enlarged) */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 pb-14">
+        <div className="grid grid-cols-2 md:grid-cols-12 gap-8 lg:gap-12 pb-14">
           
           {/* Column 1: Brand, Address & Socials */}
-          <div className="md:col-span-4 flex flex-col justify-between space-y-5">
+          <div className="col-span-2 md:col-span-4 flex flex-col justify-between space-y-5">
             <div>
               {/* Brand Logo Header (Enlarged) */}
               <Link href={brand.homeUrl || "#home"} className="flex items-center gap-3.5 w-fit">
@@ -97,7 +97,7 @@ export default function Footer({ data }: { data?: QuickTechFooterData }) {
           </div>
 
           {/* Column 2: Menus (Enlarged) */}
-          <div className="md:col-span-2 space-y-3.5">
+          <div className="col-span-1 md:col-span-2 space-y-3.5">
             <h3 className="text-[16px] font-bold text-[#1c1e1d] tracking-tight font-roboto">
               {menuTitle}
             </h3>
@@ -116,7 +116,7 @@ export default function Footer({ data }: { data?: QuickTechFooterData }) {
           </div>
 
           {/* Column 3: Information (Enlarged) */}
-          <div className="md:col-span-2 space-y-3.5">
+          <div className="col-span-1 md:col-span-2 space-y-3.5">
             <h3 className="text-[16px] font-bold text-[#1c1e1d] tracking-tight font-roboto">
               {infoTitle}
             </h3>
@@ -135,7 +135,7 @@ export default function Footer({ data }: { data?: QuickTechFooterData }) {
           </div>
 
           {/* Column 4: Location Map Preview (Enlarged) */}
-          <div className="md:col-span-4 flex items-center justify-center md:justify-end">
+          <div className="col-span-2 md:col-span-4 flex items-center justify-center md:justify-end">
             <div className="relative w-full max-w-[340px] h-[170px] rounded-2xl overflow-hidden shadow-md border border-gray-200 bg-[#e8f0e8]">
               <iframe
                 title={`${brand.name} Location`}

@@ -21,7 +21,7 @@ export default function ServiceCard({
   icon,
 }: ServiceCardProps) {
   return (
-    <div className="w-full h-full min-h-[440px] bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+    <div className="w-full h-full min-h-[440px] bg-white rounded-3xl overflow-hidden border border-gray-100  transition-all duration-300 flex flex-col justify-between group">
       <div>
         {/* Photo Container with fixed uniform aspect height */}
         <div className="relative h-52 w-full overflow-hidden bg-gray-100 shrink-0">

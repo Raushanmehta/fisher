@@ -49,14 +49,7 @@ export default function AboutSection({ data }: { data?: QuickTechAboutData }) {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
 
-            <button
-              type="button"
-              onClick={() => setIsPlaying(!isPlaying)}
-              aria-label="Play introduction video"
-              className="relative z-10 m-5 sm:m-6 w-14 h-14 rounded-full bg-[#bd070d] hover:bg-[#a6060b] text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all duration-200"
-            >
-              <FaPlay className="w-5 h-5 ml-0.5 fill-current" />
-            </button>
+
           </div>
 
           {/* Card 2: Full Service Shop Details */}

@@ -360,6 +360,20 @@
                 "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
                 "author": "Emily Watson",
                 "role": "Local Resident"
+              },
+              {
+                "id": 4,
+                "image": "/images/testimonial-1.jpg",
+                "quote": "Outstanding customer service and honest mechanical diagnostics. They thoroughly inspected my suspension, fixed the issue within hours, and kept the pricing completely fair.",
+                "author": "Michael Chang",
+                "role": "Satisfied Customer"
+              },
+              {
+                "id": 5,
+                "image": "/images/testimonial-2.jpg",
+                "quote": "Best automotive repair shop in the area! Reliable team, fast tire balancing, and genuine advice without upselling unnecessary work. Highly recommended.",
+                "author": "Jessica Miller",
+                "role": "Car Owner"
               }
             ]
           }
@@ -764,6 +778,20 @@
                 "quote": "I’ve brought both our family SUVs to Fisher Tire for regular maintenance and major repairs. Reliable, honest, and truly professional staff who treat your vehicle like their own.",
                 "author": "Emily Watson",
                 "role": "Local Resident"
+              },
+              {
+                "id": 4,
+                "image": "/images/testimonial-1.jpg",
+                "quote": "Outstanding customer service and honest mechanical diagnostics. They thoroughly inspected my suspension, fixed the issue within hours, and kept the pricing completely fair.",
+                "author": "Michael Chang",
+                "role": "Satisfied Customer"
+              },
+              {
+                "id": 5,
+                "image": "/images/testimonial-2.jpg",
+                "quote": "Best automotive repair shop in the area! Reliable team, fast tire balancing, and genuine advice without upselling unnecessary work. Highly recommended.",
+                "author": "Jessica Miller",
+                "role": "Car Owner"
               }
             ]
           }

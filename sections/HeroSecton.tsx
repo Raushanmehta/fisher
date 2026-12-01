@@ -72,11 +72,11 @@ export default function HeroSection({ data }: { data?: QuickTechHeroData }) {
 
             <div className="flex items-center gap-4 bg-[#3e4247]/85 backdrop-blur-md border border-white/20 rounded-2xl px-5 py-3.5 shadow-2xl hover:scale-102 transition-transform duration-200">
               {/* Customer Avatars */}
-              <div className="flex -space-x-2.5 overflow-hidden">
+              <div className="flex items-center -space-x-2.5 shrink-0 p-0.5">
                 {hero.trustBadge.avatars.map((avatar: string, idx: number) => (
                   <img
                     key={idx}
-                    className="inline-block h-10 w-10 sm:h-11 sm:w-11 rounded-full ring-2 ring-white/80 object-cover"
+                    className="inline-block h-10 w-10 sm:h-11 sm:w-11 shrink-0 aspect-square rounded-full ring-2 ring-white/80 object-cover"
                     src={avatar}
                     alt={`Client avatar ${idx + 1}`}
                   />
